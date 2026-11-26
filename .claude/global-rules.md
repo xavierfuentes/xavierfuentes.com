@@ -14,11 +14,8 @@ The only rules file. Skills and the editorial agent point here; don't copy these
 
 ## 2. Voice
 
-- **Posts are built from Xavi's own words**, not written by Claude in his style. Claude's prose scored 100% AI on GPTZero however it was styled or humanised; Xavi's cleaned speech scored 99% human (tests, 21–26 November 2026). Method: `blog` skill → Draft from Xavi's words.
-- **Clean, don't rewrite.** Remove fillers, stutters and false starts; add punctuation; split run-on sentences. Don't reword, smooth or reorder within a sentence.
-- **Claude's glue: about 15% of the body at most.** Linking lines, headings, the closing action. List every glue line in an HTML comment at the end of the draft.
-- **Humanizer only on Claude's text** (glue, excerpt, meta description, LinkedIn posts). Never on Xavi's words.
-- Start from the situation, the way Xavi talks; land the point and the action near the end. Peer-to-peer: a CTO talking to another CTO.
+- **How to write as Xavi: the global `voice` skill** (`~/.claude/skills/voice/SKILL.md`). Posts are assembled from his own words with at most 15% Claude glue, listed in a `[glue]` comment; that skill holds the method, the cleaning rules and `scripts/check.py`. Don't restate it here.
+- **Humanizer only on Claude's text** (glue, excerpt, meta description). Never on Xavi's words.
 - Say each thing once. If a list appears in one section, don't restate it in another.
 - Plain words. Banned: leverage, utilise, synergy, holistic, deep dive, unpack, circle back, learnings, impactful, stakeholder alignment, thought leader, excited to share, humbled, in today's fast-paced.
 - Banned stock phrases (they've already been overused here): "The uncomfortable truth", "Here's what actually works", "Most people get this wrong", "The counterintuitive truth", "multiply your estimate by three".
