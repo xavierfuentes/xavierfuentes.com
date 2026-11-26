@@ -17,7 +17,6 @@ How to do things.
 
 | Document | Purpose |
 |----------|---------|
-| [Writing Guide](guides/writing-guide.md) | Voice, tone, quality checklist |
 | [Brand Guide](guides/brand-guide.md) | Colours, typography, visual style |
 
 ## Operations

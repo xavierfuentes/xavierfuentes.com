@@ -7,18 +7,11 @@ description: Generate branded PDF lead magnets (ebooks, checklists, cheatsheets)
 
 Generate professional PDF lead magnets (ebooks, checklists, cheatsheets) with consistent branding and high-quality typography.
 
-## Agent Integration
+## Before you start
 
-**Which agents can use this skill:**
-
-| Agent | Usage |
-| ----- | ----- |
-| **drafting** | When an idea has `lead_magnet` specified, can create companion PDF content |
-| **projection-blog** | Reference lead magnets in blog CTAs |
-| **projection-newsletter** | Include lead magnets in newsletter issues |
-| **editorial** | Review lead magnet content quality |
-
-**Primary usage**: Manual invocation via `generate.py` script. Future: Dedicated lead-magnet agent for automated PDF creation from idea files.
+- Run it in the main conversation and ask Xavi which template fits (ebook, checklist or cheatsheet). Don't guess from keywords.
+- Rules in `.claude/global-rules.md` apply: no unsourced numbers, no invented stories.
+- Known issues (not yet fixed): the CSS still uses the old jungle palette and Sora fonts, and the pdfkit backend needs `wkhtmltopdf`, which isn't installed. Check `docs/guides/brand-guide.md` and test a build before promising a PDF.
 
 ## When to Use Each Template
 

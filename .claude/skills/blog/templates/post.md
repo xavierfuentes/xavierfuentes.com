@@ -1,91 +1,25 @@
-# Blog Post Template
-
-Copy to `content/drafts/YYYY-MM-slug.md` for new posts.
-
-```yaml
 ---
-# Required for Ghost
-title: "Your SEO-Optimised Title Here"
-slug: your-slug-in-kebab-case
+title: "Under 60 characters"
+slug: kebab-case-slug
 status: draft
 visibility: public
-
-# Content OS Linkage (required)
-idea_id: "2025-MM-your-idea-id"
-pillar: technology-strategy
-target_audience: cto_startup_scaleup
+content_type: opinion          # 500–1,200 words in /validate; use "framework" (1,500–2,000) only for a full how-to
+idea_id: "YYYY-MM-idea-slug"
+pillar: technology-strategy    # see .claude/skills/pipeline/context/pillars.md
+target_audience: cto_startup_scaleup   # codes in frontmatter.md
 target_outcome: inbound_leads
-
-# SEO (recommended)
-meta_title: "SEO Title (50-60 chars)"
-meta_description: "Compelling description for search results. 150-160 characters."
-
-# Feature Image (recommended)
-unsplash_prompt: "specific visual concept for Unsplash search"
-
-# Display (optional)
+meta_title: ""
+meta_description: "150–160 characters."
+excerpt: ""
 featured: false
-excerpt: "Short excerpt for listings and social."
 tags:
   - Technology Strategy
 ---
-```
 
-## Post Structure
+<!--
+Body: Xavi's cleaned words. Start from the situation; land the point and the action near the end.
+Placeholders, never invention: [ANECDOTE: Xavi – theme]  [NUMBER NEEDED: claim]
+-->
 
-```markdown
-[Opening hook - 1-2 paragraphs. Grab attention. Introduce the problem.]
+<!-- [glue] Claude's lines: list every one here. Headings count. -->
 
-## Why This Matters
-
-[Context - why should readers care? What's at stake?]
-
-## The Framework
-
-[Main content. Use subheadings, bullets, numbered steps.]
-
-### Component One
-
-[Detail]
-
-### Component Two
-
-[Detail]
-
-## Real-World Application
-
-[Case study or hypothetical. If hypothetical, frame clearly:
-"Consider a scenario where a Series B startup..."]
-
-## How to Implement
-
-1. **First step**: What to do
-2. **Second step**: What to do
-3. **Third step**: What to do
-
-## Common Mistakes
-
-- **Mistake one**: Why it's a problem
-- **Mistake two**: Why it's a problem
-
-## Next Steps
-
-[Key takeaways + CTA]
-```
-
-## Frontmatter Reference
-
-| Field | Required | Notes |
-|-------|----------|-------|
-| title | Yes | SEO-optimised, under 60 chars |
-| slug | Yes | Kebab-case, match idea slug |
-| status | Yes | draft / published / scheduled |
-| visibility | Yes | public / members / paid |
-| idea_id | Yes | Link to source idea |
-| pillar | Yes | One of 5 pillars |
-| target_audience | Recommended | From idea |
-| target_outcome | Recommended | From idea |
-| meta_description | Recommended | 150-160 chars |
-| unsplash_prompt | Recommended | Specific visual concept for feature image |
-| featured | Optional | true/false |
-| tags | Optional | Array of tags |

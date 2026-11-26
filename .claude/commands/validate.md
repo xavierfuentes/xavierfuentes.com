@@ -45,7 +45,7 @@ Check frontmatter validity across all content files.
 - market-ai-trends
 
 **Statuses (ideas):**
-- idea, drafting, ready_for_projection, published, archived
+- idea, drafting, published, archived
 
 **Statuses (posts):**
 - draft, published, scheduled

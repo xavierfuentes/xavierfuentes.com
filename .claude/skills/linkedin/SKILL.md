@@ -1,40 +1,44 @@
 ---
 name: linkedin
-description: Create LinkedIn posts for lead generation and thought leadership. Use when projecting ideas to LinkedIn, creating post series, or reviewing LinkedIn content. Includes LinkedIn-specific voice (punchier, more personal), format rules, and weekly rhythm guidance.
+description: Write a LinkedIn post from a published blog post. Use when Xavi wants a LinkedIn post, or wants one reviewed.
 ---
 
-# LinkedIn Skill
+# LinkedIn
 
-Create punchy, engaging LinkedIn posts that drive leads and build authority.
+Runs in the main conversation. Rules: `.claude/global-rules.md` (truth, voice, LinkedIn length and hook).
 
-## When to Use
+## Write a post
 
-- Creating LinkedIn projections from canonical idea drafts
-- Reviewing or editing LinkedIn posts
-- Planning weekly LinkedIn content (Tue/Wed/Thu)
-- Checking post length and format
+1. Source: one post in `content/posts/`. Not ideas, not drafts.
+2. Ask Xavi which single point from the post to use, if he hasn't said.
+3. Write **one** post. No weekday labels, no series.
+4. First person only for experiences in `memory.md` or that the post itself states as Xavi's. A hypothetical in the post stays a hypothetical.
+5. One CTA: a link to the post (in the first comment) or a question. Not both.
+6. Save to `content/linkedin/YYYY-MM-slug.md` (same slug as the post). If the file exists, add the new post under a `---` separator.
 
-## Quick Reference
+## Frontmatter
 
-**Target length:** 1,200-1,800 characters (not words!)
+```yaml
+---
+idea_id: "YYYY-MM-idea-slug"
+pillar: technology-strategy
+status: draft        # draft → posted
+posted_on: ""        # 2026-11-20 once posted
+---
+```
 
-**Hook:** Under 140 characters (before "See more")
+## Shape
 
-**Weekly rhythm:**
-- Tuesday: Framework or template
-- Wednesday: Industry take or observation
-- Thursday: Personal lesson or behind-the-scenes
+```
+Hook, under 140 characters. A claim, not a question.
 
-## Context Files
+2–4 short paragraphs. One idea.
 
-- `context/voice.md` - LinkedIn-specific voice (punchier than blog)
-- `context/format.md` - Length limits, hooks, structure
-- `context/rhythm.md` - Weekly posting schedule
+The takeaway in one line.
 
-## Brand Reference
+One CTA.
 
-See `docs/guides/brand-guide.md` for visual guidelines when creating graphics or carousel images.
+#Max #Three #Hashtags
+```
 
-## Templates
-
-- `templates/post.md` - LinkedIn post template
+Count characters before saving (`wc -m`): 1,200–1,800.

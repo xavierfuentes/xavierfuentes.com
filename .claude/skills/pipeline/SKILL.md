@@ -1,65 +1,30 @@
 ---
 name: pipeline
-description: Manage the content pipeline and idea backlog. Use when checking pipeline status, evaluating pillar distribution, reviewing idea statuses, or planning content calendar. Includes idea template, pillar definitions, and frontmatter schemas.
+description: Capture content ideas and check the pipeline. Use when Xavi has an idea for a post, or asks what's in progress or what to write next.
 ---
 
-# Pipeline Skill
+# Pipeline
 
-Manage the content pipeline from idea to publication.
+Runs in the main conversation.
 
-## When to Use
+## Capture an idea
 
-- Checking overall pipeline status (`/pipeline` command)
-- Reviewing idea backlog and priorities
-- Ensuring pillar distribution is on target
-- Planning which ideas to draft next
-- Creating new ideas with proper structure
+1. Ask Xavi, in one message: the problem, his angle, who it's for, and any real story or number he has (with its source).
+2. Write `content/ideas/YYYY-MM-slug.md` from `templates/idea.md`. Codes for `pillar`, `target_audience`, `target_outcome` come from `context/frontmatter.md` and `context/pillars.md`; don't invent new ones.
+3. Keep it lean: under 60 lines. Record what Xavi said; don't draft the post.
+4. Real stories he mentions go in the idea's Notes. Ask him whether to add them to `context/memory.md` → Real experiences.
 
-## Quick Reference
+## Check status
 
-**Idea statuses:** `idea` → `drafting` → `ready_for_projection` → `published` → `archived`
+Run `npm run pipeline`. Report in plain words: what's in drafts, what's published, what's stuck. With so few ideas, skip the pillar-percentage maths unless asked.
 
-**Pillar targets:**
-- Technology Strategy: 30%
-- Leadership & Management: 25%
-- Execution & Delivery: 20%
-- Founder Lessons: 15%
-- Market & AI Trends: 10%
+## Status flow
 
-## Context Files
+`idea → drafting → published → archived`. `/promote` sets the idea to `published` when its post goes live.
 
-- `context/pillars.md` - Content pillar definitions and targets
-- `context/frontmatter.md` - Frontmatter schemas for all file types
-- `context/workflow.md` - Status flow and weekly rhythm
-- `context/memory.md` - Author profile and voice (read before drafting)
+## Files
 
-## Templates
-
-- `templates/idea.md` - Idea file template with full frontmatter
-
-## Commands
-
-### /pipeline
-
-Run the pipeline status script to see the current state of all content.
-
-**Usage:**
-```bash
-npm run pipeline
-```
-
-**Output includes:**
-
-1. **Pipeline Status** - Counts of ideas by status (idea, drafting, ready_for_projection, published, archived) plus totals for drafts, posts, LinkedIn posts, and newsletter issues.
-
-2. **Pillar Distribution** - Active ideas by pillar with percentage vs target:
-   - ✓ = On target (within 10%)
-   - ⚠ = Under target (needs more ideas)
-   - ▲ = Over target (pause new ideas)
-
-3. **Stale Items** - Ideas in "drafting" status for 30+ days (based on YYYY-MM in the id)
-
-4. **Suggested Next Actions**:
-   - Ideas ready for drafting (have pillar and target_audience)
-   - Pillars needing more ideas (>10% under target)
-   - Drafts to review for publishing
+- `context/frontmatter.md`: all schemas and codes
+- `context/pillars.md`: pillar definitions
+- `context/memory.md`: real experiences (voice and profile: global `voice` skill)
+- `templates/idea.md`: idea template

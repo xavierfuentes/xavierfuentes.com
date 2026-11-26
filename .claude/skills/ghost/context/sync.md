@@ -33,14 +33,9 @@ This means:
 2. Run `/publish` to sync changes to Ghost
 3. Ghost version will match repo exactly
 
-### For Quick Fixes in Ghost Admin
+### Quick fixes
 
-If you must edit in Ghost Admin:
-1. Make your edit in Ghost
-2. Immediately update the corresponding markdown file
-3. Push to repo to keep them in sync
-
-**Warning:** If you don't update the markdown, your Ghost edit will be lost on next publish.
+There are no quick fixes in Ghost Admin. Fix the markdown and publish; Ghost Admin is only for site settings (theme, navigation, code injection).
 
 ## Status Mapping
 

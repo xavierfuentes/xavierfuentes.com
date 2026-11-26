@@ -3,7 +3,7 @@ CONTEXT: XavierFuentes.com – Personal website for fractional CTO services and 
 LOCALE:
 - UK English only (colour, optimise, realise, whilst, amongst).
 - London timezone (GMT/BST).
-- Dates in DD/MM/YYYY format.
+- Dates in prose as "29 September 2026"; frontmatter as 2026-09-29.
 
 PRIMARY BUSINESS GOAL:
 - Turn XavierFuentes.com + LinkedIn into a lead generation engine for coaching and fractional CTO opportunities whilst building durable thought leadership in technology strategy and entrepreneurship.
@@ -15,17 +15,12 @@ CORE METRICS:
 - Leads: 3–5 qualified enquiries per month (consultations/projects).
 
 CONTENT PILLARS:
-See `.claude/skills/pipeline/context/pillars.md` for full definitions.
-- Technology Strategy: 30%
-- Leadership & Management: 25%
-- Execution & Delivery: 20%
-- Founder Lessons: 15%
-- Market & AI Trends: 10%
+See `.claude/skills/pipeline/context/pillars.md`.
 
 CHANNELS:
 - Personal blog on Ghost (this repo → Ghost Admin API).
 - LinkedIn personal profile.
-- The Jungle Brief (newsletter, initially bi-weekly to weekly).
+- Newsletter: parked (name undecided, no issues sent yet).
 
 ################################################################################
 # PROJECT STRUCTURE
@@ -44,95 +39,50 @@ Quick reference:
 - Ideas: `id`, `pillar`, `status`, `primary_channel`, `target_audience`, `target_outcome`
 - Posts: `title`, `slug`, `status`, `visibility`, `idea_id`, `pillar`
 - LinkedIn: `idea_id`, `pillar`, `status`
-- Newsletter: `issue_number`, `issue_date`, `status`
 
 ################################################################################
 # WORKFLOW
 ################################################################################
 
-HIGH-LEVEL FLOW:
-1. **Idea capture** → `content/ideas/` (metadata + outline)
-2. **Draft creation** → `content/drafts/` (full blog content)
-3. **Channel projections** → `content/linkedin/`, `content/newsletter/`
-4. **Lead magnet** (optional) → `content/assets/`
-5. **Publish** → Move to `content/posts/`, run `/publish`
+Writing happens in the main conversation, with Xavi, so real stories and numbers come from him. One agent reviews.
 
-See `docs/strategy/execution-strategy.md` for weekly rhythm.
-
-### Visual Workflow
-
-The diagram below shows how content flows through the system, from initial idea capture through to publication on Ghost CMS and projection to other channels.
+1. **Idea** → `pipeline` skill → `content/ideas/` (lean: problem, angle, action, notes)
+2. **Draft** → `blog` skill → `content/drafts/`
+3. **Review** → `editorial` agent → PASS or BLOCK
+4. **Publish** → `/promote [slug]` → `content/posts/` → push (CI syncs to Ghost)
+5. **LinkedIn** → `linkedin` skill, from a published post → `content/linkedin/`
 
 ```mermaid
-graph TD
-    A[New Idea] --> B[idea-builder]
-    B --> C[content/ideas/]
-    C --> D[strategy agent]
-    D --> E{Select for drafting?}
-    E -->|Yes| F[drafting agent]
-    E -->|No| C
-    F --> G[content/drafts/]
-    G --> H[projection-blog agent]
-    H --> I[editorial agent]
-    I --> J{Quality check}
-    J -->|Needs work| G
-    J -->|Ready| K[Move to content/posts/]
-    K --> L[/publish command]
-    L --> M[Ghost CMS]
-    G --> N[projection-linkedin]
-    G --> O[projection-junglebrief]
-    N --> P[content/linkedin/]
-    O --> Q[content/newsletter/]
+graph LR
+    A[Idea: pipeline skill] --> B[Draft: blog skill]
+    B --> C{editorial agent}
+    C -->|BLOCK| B
+    C -->|PASS| D[/promote]
+    D --> E[Ghost via CI]
+    D --> F[LinkedIn: linkedin skill]
 ```
 
-### Content Lifecycle States
-
-Content moves through a simple linear progression, with clear ownership at each stage.
-
-```mermaid
-stateDiagram-v2
-    [*] --> idea: Captured
-    idea --> drafting: Selected for work
-    drafting --> published: Quality approved
-    published --> archived: Content retired
-    archived --> [*]
-
-    note right of idea: content/ideas/
-    note right of drafting: content/drafts/
-    note right of published: content/posts/
-```
+Idea statuses: `idea → drafting → published → archived`.
 
 PERSISTENT BACKLOG:
 - `docs/operations/backlog.md` tracks tasks across Claude sessions.
 - Read at session start, update when work completes.
 
 ################################################################################
-# AGENTS AND SKILLS
+# AGENTS, SKILLS, COMMANDS
 ################################################################################
 
-AGENTS (invoke via Task tool):
-- `idea-builder` – Capture new content ideas
-- `strategy` – Manage backlog, pillar distribution
-- `drafting` – Create blog drafts from ideas
-- `projection-blog` – Polish drafts for SEO
-- `projection-linkedin` – Create LinkedIn posts
-- `projection-junglebrief` – Assemble newsletter issues
-- `editorial` – Review content quality
-
-SKILLS (invoke via Skill tool or `/command`):
-- `pipeline` – Pipeline status, pillar tracking
-- `blog` – Blog voice, structure, templates
-- `ghost` – Publishing commands (`/publish`, `/validate`, `/promote`)
-- `linkedin` – LinkedIn format and rhythm
-- `newsletter` – Newsletter format and curation
-
-COMMANDS:
-| Command | Purpose |
-|---------|---------|
-| `/publish` | Sync content to Ghost CMS |
-| `/validate` | Check frontmatter validity |
-| `/pipeline` | Show pipeline status |
-| `/promote [slug]` | Move draft to published |
+| Name | Type | Use |
+|------|------|-----|
+| `pipeline` | skill | Capture an idea; pipeline status (`npm run pipeline`) |
+| `blog` | skill | Idea → draft → publish-ready post |
+| `linkedin` | skill | One LinkedIn post from a published post |
+| `ghost` | skill | How the Ghost sync works |
+| `pdf-leadmagnet` | skill | PDF lead magnets (see known issues in the skill) |
+| `editorial` | agent | Read-only PASS/BLOCK review before publishing |
+| `/validate` | command | Frontmatter check |
+| `/promote [slug]` | command | Draft → posts, idea → published |
+| `/publish` | command | Sync to Ghost locally |
 
 ################################################################################
 # RULES
@@ -148,4 +98,4 @@ GHOST SYNC:
 - To publish: move draft to posts/, set `status: published`, push, or run `op run --env-file=.env.op -- npm run publish` locally (credentials from 1Password).
 
 AUTHOR VOICE:
-- Read `.claude/skills/pipeline/context/memory.md` before drafting for voice authenticity.
+- Read `.claude/skills/pipeline/context/memory.md` before drafting. Its Real experiences table is the only source of first-person stories.

@@ -1,40 +1,35 @@
 ---
 name: blog
-description: Create and edit blog posts for Ghost CMS. Use when creating blog post projections from ideas, editing existing posts, or working with Ghost frontmatter and SEO. Includes blog-specific voice, structure, and templates.
+description: Draft, edit and polish blog posts for xavierfuentes.com (Ghost). Use when turning an idea into a draft, rewriting a post, or getting a draft ready to publish.
 ---
 
-# Blog Skill
+# Blog
 
-Create authoritative, SEO-optimised blog posts for Ghost CMS at xavierfuentes.com.
+Runs in the main conversation with Xavi. Rules: `.claude/global-rules.md`. Real experiences: `.claude/skills/pipeline/context/memory.md`. Voice: global `voice` skill (`~/.claude/skills/voice/references/spoken.md`).
 
-## When to Use
+Posts are built from Xavi's own words. Claude writes only the glue. Why: Claude's prose scored 100% AI on GPTZero however it was styled; Xavi's cleaned speech scored 99% human.
 
-- Creating a blog post projection from a canonical idea draft
-- Editing or refining an existing blog post
-- Checking blog post structure and SEO
-- Working with Ghost frontmatter
+## Draft from Xavi's words
 
-## Quick Reference
+1. **Read** the idea in `content/ideas/`, `memory.md`, and the titles in `content/posts/`.
+2. **Find his words on the topic.**
+   - Meeting transcripts: path in `CLAUDE.local.md` (git-ignored). Grep for topic keywords, keep only Xavi's lines, then read each hit with the lines around it so you know what he was answering.
+   - What Xavi says in this conversation counts too.
+   - Points a colleague made are not his. Leave them out.
+3. **Not enough material?** Ask Xavi to talk it through: a voice memo (transcribe with the `transcribe` skill) or a few answers in chat. Don't fill the gap with Claude's prose.
+4. **Anonymise** work-meeting material (rules §1.6). Any story used goes into `memory.md` → Real experiences once Xavi approves it.
+5. **Clean** each passage: remove fillers, stutters and false starts; add punctuation; split run-ons. Don't reword or smooth. "I think" and "right?" stay.
+6. **Assemble.** Order the passages so the post starts from the situation and lands the point near the end. Add the glue: short linking lines, headings, 1–3 internal links, the closing action. Keep glue under about 15% of the body, and list every glue line in the `[glue]` comment at the end.
+7. **Write** to `content/drafts/YYYY-MM-slug.md` from `templates/post.md`. Set the idea's `status: drafting`. 500–1,200 words; the length is what he said, never padded.
+8. **Scan.** Copy the body (no frontmatter, no comments) with `pbcopy` and ask Xavi to run it through GPTZero. It should read human. If it doesn't, cut or shorten glue; don't touch his words.
 
-**Target length:** 1,500-2,000 words (up to 2,200 for authority pieces)
+## Polish for publishing
 
-**Structure:** Hook → Context → Framework → Implementation → Pitfalls → Next Steps
+1. Run `npm run validate` and fix errors.
+2. SEO: title under 60 characters, `meta_description` 150–160 characters, keyword in the first 100 words. Run `humanizer` on the excerpt and meta description only.
+3. One CTA, pointing to a page or asset that exists.
+4. Hand to the `editorial` agent. Only PASS goes to `/promote`.
 
-**Frontmatter required:** title, slug, status, visibility, idea_id, pillar
+## Edit an existing post
 
-## Context Files
-
-- `context/voice.md` - Blog-specific voice and tone
-- `context/seo.md` - SEO guidelines and meta descriptions
-- `context/structure.md` - Post structure and formatting
-
-## Brand Reference
-
-See `docs/guides/brand-guide.md` for:
-- Colour palette (jungle-inspired: Deep Jungle, Golden Amber)
-- Typography (Sora + Source Sans 3)
-- Visual component styles
-
-## Templates
-
-- `templates/post.md` - Blog post template with frontmatter
+Same rules. Cut repetition first, then stock phrases, then anything unsourced. If a post was written by Claude, rebuild it from Xavi's words rather than polishing it.

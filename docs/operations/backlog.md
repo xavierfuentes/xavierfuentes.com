@@ -2,7 +2,7 @@
 
 A persistent task list that survives between Claude sessions. Agents should read this at the start of strategic work and update it when tasks are completed or added.
 
-**Last Updated:** 18/11/2026
+**Last Updated:** 26 November 2026
 
 ---
 
@@ -32,7 +32,10 @@ Prioritised tasks to tackle next.
 
 | Priority | Task | Idea/File | Notes |
 |----------|------|-----------|-------|
-| Medium | Polish Tech Debt draft | `2025-01-tech-debt-product-lifecycle` | Add warmth, personal moment |
+| High | Build the global `voice` skill (SKILL.md + evals) | `~/.claude/skills/voice/` (private dotfiles) | References already moved there 26 November 2026; proposal agreed in session |
+| High | Insights profile still in public `main` history | `.claude/data/memory.jsonl`, old `memory.md` | Removed from the tip once the branch merges; history needs Xavi's call (leave, or rewrite + force-push) |
+| Medium | Rebuild Tech Debt draft from Xavi's words | `2025-01-tech-debt-product-lifecycle` | New method: his transcript lines + ≤15% glue |
+| Medium | Publish microservices post | `content/drafts/2026-11-startup-microservices-premature.md` | Editorial PASS, GPTZero 99% human; waits on branch merge |
 
 ---
 

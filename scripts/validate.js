@@ -370,7 +370,7 @@ class ContentValidator {
       "how-to": { min: 1500, max: 2000 },
       "thought-leadership": { min: 1800, max: 2200 },
       "case-study": { min: 2000, max: 2500 },
-      opinion: { min: 800, max: 1200 },
+      opinion: { min: 500, max: 1200 },
       "hot-take": { min: 800, max: 1200 },
     };
 

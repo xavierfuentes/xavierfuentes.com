@@ -18,7 +18,7 @@ A GitHub-based content management system for my technical leadership blog at [xa
 - **🔍 Update Detection**: Automatically update existing content when files are modified
 - **❌ Robust Error Handling**: Comprehensive error handling and logging
 - **🧠 Content OS**: Full content pipeline with ideas, drafts, and multi-channel projections
-- **🤖 Claude Code Integration**: AI-powered agents for drafting, projection, and editorial review
+- **🤖 Claude Code Integration**: Skills for ideas, drafting and LinkedIn, plus a read-only editorial review agent
 
 ## 📁 Repository Structure
 
@@ -94,16 +94,16 @@ A GitHub-based content management system for my technical leadership blog at [xa
 
 ## ✍️ Writing Content
 
-### Content OS Workflow (Recommended)
+### Workflow
 
-The recommended way to create content is through the Content OS pipeline:
+Writing happens in a Claude Code conversation so real stories and numbers come from me, not the model.
 
-1. **Capture idea** → Use `idea-builder` agent or create file in `content/ideas/`
-2. **Draft** → Use `drafting` agent to expand into canonical draft
-3. **Project** → Use `projection-blog` agent to create Ghost-ready post in `content/drafts/`
-4. **Publish** → Move to `content/posts/` and run `/publish`
+1. **Idea** → `pipeline` skill, or create a file in `content/ideas/`
+2. **Draft** → `blog` skill, writes to `content/drafts/`
+3. **Review** → `editorial` agent returns PASS or BLOCK
+4. **Publish** → `/promote [slug]`, then push to main
 
-See `CLAUDE.md` for full workflow documentation.
+Rules: `.claude/global-rules.md`. Full workflow: `CLAUDE.md`.
 
 ### Post Structure
 
@@ -240,43 +240,19 @@ Customize `.github/workflows/` files to:
 
 ## 🤖 Claude Code Integration
 
-This repository includes a full Content OS powered by Claude Code agents, skills, and commands.
+| Name | Type | Purpose |
+|------|------|---------|
+| `pipeline` | skill | Capture ideas, pipeline status |
+| `blog` | skill | Idea → draft → publish-ready post |
+| `linkedin` | skill | One LinkedIn post from a published post |
+| `ghost` | skill | How the Ghost sync works |
+| `pdf-leadmagnet` | skill | PDF lead magnets |
+| `editorial` | agent | Read-only PASS/BLOCK review |
+| `/validate` | command | Frontmatter validation |
+| `/promote [slug]` | command | Draft → published |
+| `/publish` | command | Sync to Ghost locally |
 
-### Agents (Creative Work)
-
-| Agent | Purpose |
-|-------|---------|
-| `idea-builder` | Capture new content ideas with proper structure |
-| `strategy` | Review idea backlog, enforce pillar distribution |
-| `drafting` | Expand ideas into canonical drafts |
-| `projection-blog` | Create Ghost blog posts from ideas |
-| `projection-linkedin` | Create LinkedIn posts from ideas |
-| `projection-newsletter` | Assemble newsletter issues |
-| `editorial` | Review consistency and quality |
-
-### Commands (Operational Tasks)
-
-| Command | Purpose |
-|---------|---------|
-| `/publish` | Sync content to Ghost CMS |
-| `/validate` | Run frontmatter validation |
-| `/pipeline` | Show content status and pillar distribution |
-| `/promote [slug]` | Move draft to published |
-| `/weekly` | Generate Monday planning review |
-
-### Content Flow
-
-```
-Research → idea-builder → strategy → drafting → projection-* → editorial → /publish
-```
-
-### Configuration
-
-- **CLAUDE.md** - Main instructions for Claude Code
-- **.claude/agents/** - Agent definitions
-- **.claude/skills/content-os/** - Skill with commands and context files
-
-See `CLAUDE.md` for full documentation of the Content OS workflow.
+Configuration: `CLAUDE.md`, `.claude/global-rules.md` (the only rules file), `.claude/agents/`, `.claude/skills/`, `.claude/commands/`.
 
 ## 🚨 Troubleshooting
 

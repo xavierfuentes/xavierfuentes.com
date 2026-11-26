@@ -25,7 +25,7 @@ notes: "Context and references"      # Optional
 |-------|----------|------|-------|
 | id | Yes | string | Format: YYYY-MM-slug |
 | pillar | Yes | enum | See pillar definitions |
-| status | Yes | enum | idea, drafting, ready_for_projection, published, archived |
+| status | Yes | enum | idea, drafting, published, archived |
 | primary_channel | Yes | enum | personal_blog, linkedin, newsletter |
 | secondary_channels | No | array | Any of the channel enums |
 | target_audience | Yes | string | Short code describing persona |
@@ -37,12 +37,12 @@ notes: "Context and references"      # Optional
 ### Status Flow
 
 ```
-idea → drafting → ready_for_projection → published → archived
+idea → drafting → published → archived
 ```
 
 When an idea moves to `drafting`, create a draft file in `content/drafts/`.
 The draft file is where you write and edit — ideas stay lean.
-When the draft is complete and ready for channel adaptation (LinkedIn, newsletter), set status to `ready_for_projection`.
+`/promote` sets the idea to `published` when its post goes live.
 
 ## Blog Posts (`content/posts/*.md`, `content/drafts/*.md`)
 
@@ -52,13 +52,13 @@ title: "Your Post Title"
 slug: "your-post-slug"
 status: draft
 visibility: public
+content_type: opinion
 idea_id: "YYYY-MM-slug"              # Required, links to idea
 pillar: technology-strategy          # From idea
 target_audience: "cto_startup_scaleup"
 target_outcome: "inbound_leads"
 meta_title: "SEO title if different"
 meta_description: "150-160 char description"
-unsplash_prompt: "specific visual concept for feature image"
 feature_image: "/images/your-image.jpg"
 featured: false
 tags:
@@ -86,7 +86,7 @@ authors:
 | pillar | Yes | From parent idea |
 | target_audience | No | From parent idea |
 | target_outcome | No | From parent idea |
-| unsplash_prompt | No | Specific visual concept for Unsplash feature image search |
+| content_type | No | Sets the /validate word range: `opinion` 500–1,200 (default for new posts), `framework` 1,500–2,000 |
 
 ## LinkedIn Posts (`content/linkedin/*.md`)
 
@@ -95,9 +95,7 @@ authors:
 idea_id: "YYYY-MM-slug"
 pillar: technology-strategy
 status: draft
-sequence: 1                   # Optional, for series
-target_audience: "cto_startup_scaleup"
-target_outcome: "authority"
+posted_on: ""                 # YYYY-MM-DD once posted
 ---
 ```
 
@@ -107,10 +105,10 @@ target_outcome: "authority"
 |-------|----------|-------|
 | idea_id | Yes | Links to source idea |
 | pillar | Yes | From parent idea |
-| status | Yes | draft, ready_for_review, ready_for_posting, posted |
-| sequence | No | Order within a mini-series |
+| status | Yes | draft, posted |
+| posted_on | No | Date it went out |
 
-## Newsletter Issues (`content/newsletter/*.md`)
+## Newsletter Issues (`content/newsletter/*.md`): parked
 
 ```yaml
 ---
@@ -164,14 +162,13 @@ Each content type has its own status flow, reflecting different review and publi
 ### Ideas (`content/ideas/`)
 
 ```
-idea → drafting → ready_for_projection → published → archived
+idea → drafting → published → archived
 ```
 
 | Status | Meaning |
 |--------|---------|
-| idea | Captured concept, outline created |
-| drafting | Draft exists in `content/drafts/`, actively being written |
-| ready_for_projection | Draft complete, ready for channel adaptation (LinkedIn, newsletter) |
+| idea | Captured concept |
+| drafting | Draft exists in `content/drafts/` |
 | published | Blog post is live on Ghost |
 | archived | No longer relevant |
 
@@ -190,15 +187,8 @@ draft → published (or scheduled)
 ### LinkedIn (`content/linkedin/`)
 
 ```
-draft → ready_for_review → ready_for_posting → posted
+draft → posted
 ```
-
-| Status | Meaning |
-|--------|---------|
-| draft | Initial creation |
-| ready_for_review | Content complete, awaiting editorial review |
-| ready_for_posting | Reviewed and approved, ready to post |
-| posted | Published on LinkedIn |
 
 ### Newsletter (`content/newsletter/`)
 

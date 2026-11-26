@@ -1,46 +1,13 @@
-# Author Profile and Voice
+# Real experiences
 
-Read this before drafting. Sources of truth for voice: this file, `.claude/skills/blog/context/voice.md` and `.claude/global-rules.md`.
-Content relationships live in frontmatter (`idea_id`, `pillar`); pillar targets are in `CLAUDE.md`.
+Read before drafting. Rules live in `.claude/global-rules.md`. How Xavi sounds, and his profile, live in the global `voice` skill (private, `~/.claude/skills/voice/`), not in this public repo.
 
-Insights Discovery colour energies: High Yellow (91%), High Red (72%), Lower Blue (37%), Lower Green (39%).
+The only first-person material agents may use. Each entry: what happened, where it's already been used. Xavi adds entries; agents never do.
 
-## Author Profile
+| Experience | Source | Used in |
+|-----------|--------|---------|
+| Pushed to build a custom Kitchen Display System at Nando's because off-the-shelf systems couldn't model how the kitchen cooks | Xavi (published) | `content/posts/2025-01-build-vs-buy-framework.md` |
+| A team proposed a new microservice for an AI feature. Xavi asked "what breaks if we don't separate?"; the answer was "nothing". He raised infra cost, maintenance and a new CI/CD pipeline, and asked for infra to be in the decision. Anonymise: no company, people or product. | Xavi, work meeting 11 June 2026, approved anonymised 25 November 2026 | `content/drafts/2026-11-startup-microservices-premature.md` |
+| A team debated a gateway vs the monolith for a new public API. Xavi: agree the contract first (URL scheme, contract, auth flow are expensive to change; where it runs is reversible); nobody could name a second service needing a gateway in six months, so start with the monolith and write down the triggers (a second backend, per-customer limits becoming commercial). Anonymise. | Xavi, work meeting 23 September 2026, approved anonymised 25 November 2026 | `content/drafts/2026-11-startup-microservices-premature.md` |
 
-From Xavier's Insights Discovery assessment (Type 26 - Motivating Inspirer):
-
-**Natural Strengths:**
-- Big-picture thinking
-- Story-driven communication
-- Energetic and enthusiastic
-- Democratic, involves others
-- Quick to see possibilities
-- Warm and empathetic
-
-**Voice Signatures (sounds like Xavier):**
-- "Here's what actually works..."
-- "Most people get this wrong because..."
-- "I made this mistake at [company]—here's what I learned"
-- "The uncomfortable truth is..."
-- Direct opinions, stated confidently
-- Frameworks and mental models over abstract theory
-
-**Doesn't Sound Like Xavier:**
-- Overly hedged statements
-- Dense, detail-heavy explainers without a clear point
-- Formal, distant, corporate tone
-- Content that reads like a textbook
-- Excessive caveats or disclaimers
-
-**Tendencies to Watch:**
-- Prefers verbal over written — best ideas may come from spoken notes
-- Bored by detail — ensure important specifics aren't glossed over
-- Starts many things — series need deliberate completion
-- Can exaggerate significance — check claims are grounded
-- Values opinions over pure facts — balance conviction with evidence
-
-**Communication Preferences:**
-- Be direct—don't bury feedback in qualifications
-- Focus on the "so what?"—does this land?
-- Recognise what's working before noting issues
-- Keep it lively, not dull or procedural
+<!-- Xavi: add more rows. Without them, drafts will contain [ANECDOTE: Xavi] placeholders. -->

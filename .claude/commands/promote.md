@@ -15,10 +15,12 @@ Move a draft to published status.
 ## What It Does
 
 1. Finds the file in `content/drafts/` matching the slug
-2. Validates frontmatter
-3. Changes `status: draft` → `status: published`
-4. Moves file from `content/drafts/` to `content/posts/`
-5. Runs `/publish` to sync to Ghost
+2. Validates frontmatter (`npm run validate`)
+3. Checks the `editorial` agent returned PASS for this draft; if not, run it first
+4. Changes `status: draft` → `status: published`
+5. Moves file from `content/drafts/` to `content/posts/` (`git mv`)
+6. Sets `status: published` in the idea file named by `idea_id`
+7. Publishes: push to main (CI runs `publish.js`), or `op run --env-file=.env.op -- npm run publish`
 
 ## Example
 
@@ -32,7 +34,8 @@ Promoting: tech-debt-denial
 
 ✓ Validated frontmatter
 ✓ Updated status to published
-✓ Moved to content/posts/2024-01-15-tech-debt-denial.md
+✓ Moved to content/posts/2026-01-tech-debt-denial.md
+✓ Idea status set to published
 ✓ Published to Ghost
 
 Post is now live at: https://xavierfuentes.com/tech-debt-denial/
@@ -72,7 +75,8 @@ If the command isn't available, manually:
 1. Open the draft file
 2. Change `status: draft` to `status: published`
 3. Move file: `mv content/drafts/file.md content/posts/`
-4. Run `npm run publish`
+4. Set `status: published` in the idea file
+5. Run `op run --env-file=.env.op -- npm run publish`
 
 ## Related Commands
 

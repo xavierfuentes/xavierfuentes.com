@@ -1,7 +1,7 @@
 ---
 id: 2025-01-startup-microservices-premature
 pillar: technology-strategy
-status: idea
+status: drafting
 primary_channel: personal_blog
 secondary_channels:
   - linkedin
