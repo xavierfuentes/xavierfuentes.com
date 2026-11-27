@@ -1,7 +1,7 @@
 ---
 id: 2025-12-ai-strategy-for-leaders-who-dont-code
 pillar: market-ai-trends
-status: drafting
+status: idea
 primary_channel: personal_blog
 secondary_channels:
   - linkedin

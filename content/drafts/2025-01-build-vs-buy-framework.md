@@ -1,7 +1,7 @@
 ---
 title: "Build vs Buy: A Decision Framework for Technical Leaders"
 slug: build-vs-buy-decision-framework
-status: published
+status: draft
 visibility: public
 
 # Content OS Linkage

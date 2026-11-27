@@ -1,7 +1,7 @@
 ---
 id: 2025-01-build-vs-buy-framework
 pillar: technology-strategy
-status: published
+status: drafting
 primary_channel: personal_blog
 secondary_channels:
   - linkedin

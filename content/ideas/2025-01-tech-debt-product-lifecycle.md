@@ -1,7 +1,7 @@
 ---
 id: 2025-01-tech-debt-product-lifecycle
 pillar: technology-strategy
-status: drafting
+status: idea
 primary_channel: personal_blog
 secondary_channels:
   - linkedin

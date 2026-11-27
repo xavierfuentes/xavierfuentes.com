@@ -1,7 +1,7 @@
 ---
 title: "Your Startup Probably Doesn't Need Microservices Yet"
 slug: startup-microservices-vs-monolith
-status: draft
+status: published
 visibility: public
 content_type: opinion
 idea_id: "2025-01-startup-microservices-premature"
@@ -50,8 +50,6 @@ And this is the plan. It's like, we're going to start simple, we're going to del
 
 Security, visibility, scalability and a stable stack. Those are the three, four things that we need to start from, basically, before we think about how to split up into new services. We need to be clear on those first.
 
-It's the same kind of call as [deciding what to build and what to buy](/build-vs-buy-decision-framework/).
-
 So this week, take the next new service someone proposes and ask what breaks if you don't separate it. If the answer is nothing, that's it. Monolith.
 
-<!-- [glue] Claude's lines: the opening sentence; "The answer was: nothing. It would just add more complexity to the service we already had." (paraphrase of the team's answer); "So I said to the person running our infrastructure:"; "Another team was deciding whether a new public API needed its own gateway or could live in the monolith."; "Nobody had a candidate yet." (paraphrase of a colleague); the build-vs-buy link line; the closing action. Headings are Claude's. -->
+<!-- [glue] Claude's lines: the opening sentence; "The answer was: nothing. It would just add more complexity to the service we already had." (paraphrase of the team's answer); "So I said to the person running our infrastructure:"; "Another team was deciding whether a new public API needed its own gateway or could live in the monolith."; "Nobody had a candidate yet." (paraphrase of a colleague); the closing action. Headings are Claude's. -->

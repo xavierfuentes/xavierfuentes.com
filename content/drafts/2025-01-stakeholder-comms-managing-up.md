@@ -1,7 +1,7 @@
 ---
 title: "Why Good Technical Leaders Get Micromanaged (and the Five-Line Fix)"
 slug: stakeholder-comms-managing-up
-status: published
+status: draft
 visibility: public
 
 # Content OS Linkage
