@@ -33,6 +33,8 @@ Prioritised tasks to tackle next.
 | Priority | Task | Idea/File | Notes |
 |----------|------|-----------|-------|
 | High | Insights profile still in public `main` history | `.claude/data/memory.jsonl`, old `memory.md` | Removed from the tip once the branch merges; history needs Xavi's call (leave, or rewrite + force-push) |
+| High | GPTZero the 6 unscanned LinkedIn posts before each goes out (credits ran out 27 November 2026, renew 1 December) | `content/linkedin/2026-11-{ai-written-documents,go-faster-without-hiring,find-your-1x-before-10x,hire-architects-not-builders}.md`, `2025-01-{stakeholder-comms-managing-up,first-90-days-technical-leader}.md` | Scanned: microservices 100%, deployment plan 79%. Lesson: rawer transcript lines didn't change the score; free plan doesn't highlight sentences |
+| Medium | Draft "conscious opt-out" release-plan post | `content/ideas/2026-11-conscious-opt-out-release-plans.md` | After the deployment-plan post; needs Xavi's lines on the deployment/release/rollout split and a shareable figure, if any |
 | Medium | Rebuild Tech Debt draft from Xavi's words (old draft deleted 27 November 2026) | `2025-01-tech-debt-product-lifecycle` | New method: his transcript lines + ≤15% glue |
 | Low | Rebuild build-vs-buy from his words, or archive it | `content/drafts/2025-01-build-vs-buy-framework.md` | Unpublished 27 November 2026 (Claude prose) |
 | Low | Xavi: delete old drafts in Ghost Admin (tech debt, AI strategy, old Claude Code draft) | Ghost Admin | Sync never deletes |
