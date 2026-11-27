@@ -12,7 +12,7 @@ Tasks currently being worked on.
 
 | Task | Idea/File | Notes | Started |
 |------|-----------|-------|---------|
-| — | — | — | — |
+| Xavi: read + approve 7 drafts (GPTZero Human 100% each, 27 November 2026) built from his words | go-faster-without-hiring, find-your-1x-before-10x, deployment-plan, ai-written-documents, hire-architects-not-builders, stakeholder-comms (rebuilt), first-90-days (rebuilt) | All ≥86% his words, editorial issues fixed 27 November 2026; open calls: DevOps outsourcing line, deployment incident detail, API/MCP roadmap hint, memory.md rows | 2026-11-27 |
 
 ---
 
@@ -32,10 +32,10 @@ Prioritised tasks to tackle next.
 
 | Priority | Task | Idea/File | Notes |
 |----------|------|-----------|-------|
-| High | Build the global `voice` skill (SKILL.md + evals) | `~/.claude/skills/voice/` (private dotfiles) | References already moved there 26 November 2026; proposal agreed in session |
 | High | Insights profile still in public `main` history | `.claude/data/memory.jsonl`, old `memory.md` | Removed from the tip once the branch merges; history needs Xavi's call (leave, or rewrite + force-push) |
-| Medium | Rebuild Tech Debt draft from Xavi's words | `2025-01-tech-debt-product-lifecycle` | New method: his transcript lines + ≤15% glue |
-| Medium | Publish microservices post | `content/drafts/2026-11-startup-microservices-premature.md` | Editorial PASS, GPTZero 99% human; waits on branch merge |
+| Medium | Rebuild Tech Debt draft from Xavi's words (old draft deleted 27 November 2026) | `2025-01-tech-debt-product-lifecycle` | New method: his transcript lines + ≤15% glue |
+| Low | Rebuild build-vs-buy from his words, or archive it | `content/drafts/2025-01-build-vs-buy-framework.md` | Unpublished 27 November 2026 (Claude prose) |
+| Low | Xavi: delete old drafts in Ghost Admin (tech debt, AI strategy, old Claude Code draft) | Ghost Admin | Sync never deletes |
 
 ---
 
@@ -55,6 +55,8 @@ Keep last 10 completed tasks for context.
 
 | Task | Idea/File | Completed |
 |------|-----------|-----------|
+| Unpublished 3 Claude-written posts; published microservices post | `content/posts/2026-11-startup-microservices-premature.md` | 27/11/2026 |
+| Built global `voice` skill with evals | `~/.claude/skills/voice/` | 26/11/2026 |
 | Publish Stakeholder Comms article + LinkedIn | `2025-01-stakeholder-comms-managing-up` | 19/01/2026 |
 | Content OS improvements round 2 | `.claude/`, `scripts/` | 17/01/2026 |
 | Major Content OS refactor: agents, skills, hooks | `.claude/` | 17/01/2026 |

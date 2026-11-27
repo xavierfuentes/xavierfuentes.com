@@ -1,187 +1,68 @@
 ---
-title: "The First 90 Days as a Technical Leader: Why Restraint Beats Rapid Change"
+title: "First 90 Days as a Technical Leader: Make It Boring"
 slug: first-90-days-technical-leader
 status: draft
 visibility: public
-
-# Content OS Linkage
+content_type: opinion
 idea_id: "2025-01-first-90-days-technical-leader"
 pillar: leadership-management
-target_audience: new_cto, eng_manager_new_role
+target_audience: cto_startup_scaleup
 target_outcome: inbound_leads
-
-# SEO Fields
-meta_title: "First 90 Days as CTO: A Restraint-First Approach"
-meta_description: "Most technical leadership transitions fail from premature action, not inaction. Learn the restraint-first approach to your first 90 days as CTO."
-
-# Feature Image
-unsplash_prompt: "person standing still in busy office corridor, calm amid motion blur, contemplative leadership"
-
-# Display Options
+meta_title: "First 90 Days as a Technical Leader: Make It Boring"
+meta_description: "What I did in my first 90 days as a technical leader at a scaleup: build a boring machine, add process carefully, and pick the one fix that earns trust first."
+excerpt: "Start with what makes engineering boring, and with the one fix that earns back trust."
 featured: false
-excerpt: "Most technical leadership transitions fail from premature action, not inaction. Here's a restraint-first approach to your first 90 days — and how to know when a role isn't fixable."
-
-# Categorisation
 tags:
   - Leadership
-  - Career Transitions
   - CTO
 ---
 
-Picture this: you're the fourth person to hold the role in eighteen months. You know it's a red flag. You take the job anyway.
+<!-- Method: Xavi's own words from work meetings (April to September 2026, anonymised), fillers removed. Claude added only the lines marked [glue] in the comment at the end. -->
 
-You tell yourself the story every ambitious leader tells: "I can fix this." The title is good. The offer is generous. Pride and pressure make a dangerous combination.
+What I learned in my first 90 days as a technical leader at a scaleup.
 
-Seven months later, you're gone.
+## What engineering needed
 
-I've seen this pattern play out dozens of times — and I've lived versions of it myself. The pressure to prove yourself fast is real. Boards want visible progress. Founders expect transformation. And your own ego whispers that you're different, that you'll succeed where others failed. That voice is the most dangerous one of all.
+Knowing what needed to be addressed from an engineering point of view is very different from what needs to be addressed from a product point of view. Let's just say that what engineering needed was more obvious, and was ready earlier this year, than what product needed.
 
-Here's the problem: most "first 90 days" advice is optimised for consultants, not incoming leaders. And it's the number one reason technical leadership transitions fail.
+## The boring machine
 
-## Why the Standard Playbook Fails
+I did a presentation to the guys when I joined, after a month or two, with what I've learned back then. I called it the boring machine. My goal in this company was to put together the boring machine. What does that mean? Well, it means that there are a lot of tasks that we can automate. There are a lot of tasks that can address tech debt.
 
-The classic 90-day framework — assess, plan, execute — sounds logical. It's what MBAs teach. It's what boards expect. It's also designed for people who parachute in, deliver recommendations, and leave before living with the consequences.
+It's to make sure that this is the most boring working place ever, because when you guys don't need to be thinking about certifications, about upgrading PHP, you just focus on the right things.
 
-When you're joining as a permanent leader, the dynamics are fundamentally different. You're not here to assess and advise. You're here to lead a team through change whilst maintaining their trust, productivity, and morale. That requires something the consulting model ignores entirely: **legitimacy**.
+The way I'm seeing the role now is that I take care of the operations. So I need to put everything in place to make operations boring.
 
-Legitimacy isn't granted by your title. It's earned through demonstrated understanding of context, respect for what exists, and thoughtful action that shows you've done the work to understand why things are the way they are.
+## Adding more process
 
-New leaders who arrive with transformation agendas often fail not because their ideas are wrong, but because they haven't earned the right to implement them. They reorganise teams before understanding why those teams exist. They introduce new tools before learning what problems the current tools were solving. They criticise decisions made under constraints they never experienced.
+I think this is where most of the maturity was lacking in the process: that planning of engineering. Basically, to answer the question of anyone outside engineering: what the hell is engineering working on, and why things are taking longer than I thought they would, or what are they going to be working on for the rest of the year?
 
-The result? Resistance. Resentment. And months of cleanup whilst the organisation recovers from well-intentioned but premature change.
+For now we work in terms of quarters. Nobody's measuring throughput. We just want to find and optimise this boring machine and how we operate.
 
-## The Restraint-First 90 Days
+Take deployment plans. It was a decision that I felt would be more controversial at the beginning, because it was adding more process. You might have felt a bit like, oh, this is just more process and it's not really achieving anything. And in fact it's not mandatory unless it's high risk. So if you don't want to do a deployment plan, just mitigate the risks, and then it's fine.
 
-What if, instead of racing to make your mark, you deliberately slowed down? What if the best thing you could do in your first 90 days was listen more than you speak, observe more than you act, and resist the urge to prove how different you are from your predecessor?
+I think getting to a much more mature approach in engineering culture is part of my job anyway. It was a great opportunity for me, because I saw it as: I can help this company mature.
 
-This is the restraint-first approach. It's not passive — it's strategic. You're building the context and trust that will make your eventual changes more effective and more durable.
+## People use the language
 
-### Weeks 1-4: Deep Listening
+Six months in, I wanted to say thank you to all of you, because when I joined I started bringing new processes and talking about being more mature, and you guys did an amazing job at putting up with me, and the patience. I received lots of feedback from many people in engineering and outside of engineering as well.
 
-Your only job in the first month is to understand. Not to form conclusions. Not to identify problems. Just to absorb.
+I went to our weekly leads meeting saying, okay, the boring machine, first of all let's celebrate: this is working. People use the language. We planted the seed. The fact that if you talk about the boring machine, a PM knows what you're talking about, that is a win to me.
 
-- **Schedule 1:1s with every direct report**, and go at least one level deeper if feasible
-- **Shadow key meetings without contributing** — announce this explicitly: "I'm here to learn, not to judge"
-- **Read everything**: architecture documents, post-mortems, strategy decks, Slack history
-- **Ask open questions**: "What's working well? What would you change? What do I need to understand about this team's history?"
+The leads meeting gives more exposure to the others, and I think we're getting to a good cadence now. And the fact that you own a programme doesn't mean that you have to do absolutely everything. You own the definition of done. That's what you own.
 
-The temptation will be enormous to share your observations. Resist it. The moment you start offering opinions, people stop telling you the truth and start performing for the new boss.
+## The stable stack
 
-### Weeks 5-8: Mapping the Landscape
+In terms of LTS for our stack, as soon as a version becomes LTS we should move to that version immediately. That's the ideal situation.
 
-Now you can start forming a picture. But keep it internal. This is about building your own understanding, not announcing conclusions.
+The programme needs to end, otherwise we'll always have a bag of crap. The idea is to create the framework so we can set reminders, we can do automations, a Slackbot that checks this for us, whatever it is that actually triggers a new ticket every x amount of time. The goal is to finish the year on LTS, and then: how are we going to make sure that we don't need this programme ever again?
 
-- Identify what's actually working (there's always more than you initially think)
-- Note genuine pain points vs. surface complaints
-- Understand the constraints that shaped current decisions — budget, timing, talent, history
-- Map the political landscape: who has influence, who has concerns, who feels overlooked
+I think it would be a good idea to track those foundational dependencies from an infrastructure point of view. The main outcome is not just to end up on LTS on all of them, but also a semi-automated way of at least tracking them, in order to be ready in advance rather than one day saying, "Oh, we need to upgrade the database because we have a tight deadline." It's like, no, we knew three months in advance that end of life was coming, and we've been preparing for this.
 
-Write this down for yourself. Don't share it yet. The act of articulating your observations will reveal gaps in your understanding.
+## The sequence matters more than the stack
 
-### Weeks 9-12: Small Wins Only
+Someone new on my team shared their own 90-day plan with me. I told them: I think the sequence matters more than the stack in your case. You have a challenge now, which is eroded trust. So I think a reliable test suite, stabilising it, would unlock credibility if you get it to a much better space, because until now it was very flaky, slow, and the devs don't trust it. Again, this is your choice. This is your 90-day plan.
 
-Only now should you consider visible action. But apply strict criteria to what qualifies as a "safe" first move.
+So in your first 90 days, find the thing that would unlock credibility, and do that first.
 
-**A good first action is:**
-
-- **Visible** — people notice you did something
-- **Quick to implement** — days, not weeks
-- **Reversible** — if it doesn't work, you can undo it
-- **Goodwill-building** — makes someone's life easier
-- **Low risk** — no technical debt, no political landmines
-
-**Examples of good first actions:** fixing an annoying process bottleneck, approving a tool the team has wanted, removing an unnecessary meeting, resolving a long-standing support ticket that's been deprioritised.
-
-**Bad first actions:** reorganising team structure, introducing new development processes, changing the technology stack, setting aggressive new targets, publicly critiquing past decisions.
-
-## When Restraint Isn't Enough
-
-Sometimes the problem isn't how you lead — it's whether you should have joined at all.
-
-Consider a common scenario: a new technology leader joins a well-funded startup. They inherit a small team, an expensive outsourced agency handling core systems, and an architecture that's grown far more complex than the product requires. The founder wants the product live in six months.
-
-The new leader wants to practice restraint. They really do. But they're being asked to solve the problem *now*. So they do what feels strategic: focus on team-building first, scaling the engineering department significantly. Senior engineers, principal engineers, squad leads. The plan is to bring development in-house.
-
-It's the right strategy. But they execute it without fully understanding the politics. There are dynamics between stakeholders they haven't mapped. Key relationships and dependencies they don't see. They're building a team to solve a technical problem, but the real problems aren't technical.
-
-Within months, they're out.
-
-The mistake wasn't their first 90 days. It was ignoring what those days revealed. Four leaders in eighteen months isn't a challenge to overcome — it's a symptom of something deeper. Sometimes the restraint you need isn't in how you lead. It's in whether you join at all.
-
-## Managing Upward Expectations
-
-The hardest part of the restraint-first approach is explaining it to stakeholders who expect immediate visible change.
-
-**For boards and executives:** "My priority in the first 90 days is understanding the real state of our technology and team. I'm conducting a thorough assessment so that when I propose changes, they'll be grounded in context and more likely to succeed. I'll share my initial observations at [specific date]."
-
-**For your team:** "I'm not here to prove how different I am from what came before. I'm here to understand what's working, what isn't, and what you need from me to be effective. My job in these first months is to listen."
-
-**For yourself:** The urge to act is often anxiety in disguise. New leaders feel like they need to justify their hire. But you were hired for your judgement, not your speed. Demonstrating restraint is itself a signal of maturity.
-
-## Practical Implementation
-
-### The Listening Tour
-
-Block 60-90 minutes for each 1:1. Start with context questions, not problem-solving:
-
-- "Walk me through a typical week for you"
-- "What's the best thing about working here? What's the most frustrating?"
-- "What do you wish previous leadership had understood?"
-- "What should I absolutely not change?"
-
-### Questions to Avoid Early
-
-- "What would you do differently?" — too leading, invites performance
-- "Why do you do it this way?" — sounds like criticism
-- "Have you considered...?" — you're not here to advise yet
-
-### Identifying Safe Quick Wins
-
-**Look for:**
-- Blockers that everyone agrees are blockers
-- Approvals that have been stuck in limbo
-- Small quality-of-life improvements
-- Symbolic gestures that signal you're paying attention
-
-**Avoid anything that:**
-- Requires significant engineering effort
-- Changes reporting structures
-- Sets precedents you might regret
-- Could be interpreted as criticism of individuals
-
-## Before You Even Start: Reading the Red Flags
-
-Sometimes the most important restraint happens before day one.
-
-**Warning signs to take seriously:**
-
-- **High turnover in the role** — if you're the third or fourth person in two years, ask why
-- **Unrealistic timelines already set** — "we need this live in six months" before you've assessed anything
-- **Key technical decisions made by non-technical stakeholders** — especially if they're politically protected
-- **Opacity about the real state of things** — if you can't get straight answers in interviews, you won't get them later
-
-The best leaders I know have walked away from roles that looked great on paper. They understood that no amount of skill can fix an environment that doesn't want to be fixed.
-
-If you're reading this and already in the role — it's not too late to reassess. Sometimes restraint means acknowledging you're in an unwinnable situation and planning your exit, not your transformation.
-
-## Common Mistakes to Avoid
-
-**Reorganising teams too early.** Team structures reflect history, relationships, and hard-won compromises. Changing them without understanding why they exist creates chaos and resentment.
-
-**Introducing new tools or processes in month one.** Even beneficial changes create disruption. Wait until you understand the current tools' strengths and the team's capacity for change.
-
-**Criticising your predecessor.** Even if the criticism is deserved, it signals that you'll do the same to others. It also ignores the constraints they operated under that you may not yet understand.
-
-**Making promises about timelines or outcomes.** You don't have enough information yet. Underpromise until you understand the landscape.
-
-**Confusing activity with progress.** Sending lots of emails, scheduling lots of meetings, and proposing lots of initiatives feels productive. It's often just noise. Real progress in the first 90 days looks like deepening understanding, not generating activity.
-
-## The Counterintuitive Truth
-
-The leaders who make the biggest impact over years are often the ones who made the smallest visible changes in their first months. They arrive with humility. They listen with genuine curiosity. They respect what exists whilst forming their own views. And when they finally act, they do so with legitimacy — earned through demonstrated understanding, not assumed from title.
-
-Your first 90 days aren't about proving yourself. They're about earning the right to lead meaningful change later.
-
----
-
-**Navigating a leadership transition?** I put together a printable First 90 Days Checklist with the full framework — week-by-week actions, questions to ask, and red flags to watch for. [Subscribe to The Jungle Brief](/newsletter) and I'll send it straight to your inbox.
+<!-- [glue] Claude's lines: the opening sentence; "our weekly leads meeting", "a reliable test suite", "our stack", "upgrade the database" (replace internal names); "Take deployment plans."; "The leads meeting" (subject added); "Six months in,"; "Someone new on my team shared their own 90-day plan with me. I told them:"; the closing action. Headings are Claude's, mostly lifted from his lines. -->
