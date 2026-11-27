@@ -5,26 +5,26 @@ status: draft
 posted_on: ""
 ---
 
-<!-- Method: Xavi's own lines, taken from the blog post (itself built from his meeting words). Claude added only the [glue] lines. Delete LinkedIn's link preview card before posting (it costs reach); the bare URL doesn't. -->
+<!-- Method: Xavi's own lines from the meeting transcripts behind the blog post, cleaned less than the blog version (GPTZero read the tidier first version as 79% human). Claude added only the [glue] lines. Delete LinkedIn's link preview card before posting (it costs reach); the bare URL doesn't. -->
 
-You just need to read the bloody deployment plan.
+You don't even need to be a developer. You just need to read the bloody deployment plan.
 
-On one release, there was a red section in the deployment plan saying this is going to break authentication. If it happens at 2 in the morning, customers are just going to find a lot of 401s when they come back.
+I held off a production release because there was a risk of our customers' authentication breaking. A manual login for each one of them, which is okay. But if they have a bunch of APIs connected using tokens and it happens at 2 in the morning, they're just going to find a lot of 401s when they come back. That wouldn't look okay, especially because it could have been prevented.
+
+There was a red section in the deployment plan saying this is going to break authentication.
 
 So that's what I said: no, this is too big. If there's a solution, which I think there is, then do it. And if there isn't, then we need to tell customers in advance so they're prepared.
 
-I held off the production release. When it went out later, it still broke authentication for some API customers.
+The data tells me that the big deployments don't go well the first time. Therefore, we just need better process, and that's on me.
 
-I had said it in a comment on the plan: there's a risk, but it's not a blocker, it's your call. And that was on me. I said the decision is yours, which I really mean, but I didn't ask you to record it.
+This is not on anyone. This is on all of us, and we all have something to learn about this.
 
-This is not on anyone. This is on all of us. We're all responsible for quality. Quality is a function, it's not a role.
+It's not to slow you down, and it's not to blame. It's to force a thinking process, basically. It's trying to enforce a cultural change, to slow down to go faster, or more reliable.
 
-The idea of the deployment plan is to force the exercise of thinking. It's not to slow you down. It's not to blame. It's to slow down to go faster.
-
-Clearly we're all using AI. It's fine if the deployment plan is AI-generated. But we shouldn't outsource our thinking.
+I'm talking before coding. It should be an instrument for the team to raise concerns about the architecture, if anything. It should trigger conversations that right now happen either sequentially, which is not efficient, or not at all.
 
 Full post: https://xavierfuentes.com/deployment-plan-forcing-function/
 
 #SoftwareDelivery #EngineeringLeadership
 
-<!-- [glue] Claude's lines: "On one release," (lead-in); "When it went out later, it still broke authentication for some API customers." (from the post's glue); the CTA line; hashtags. -->
+<!-- [glue] Claude's lines: "There was a red section in the deployment plan saying this is going to break authentication." (his words, reordered into a sentence); "A manual login for each one of them" (his clause made a fragment); "our customers'" (possessive added). -->
