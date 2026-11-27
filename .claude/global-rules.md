@@ -28,7 +28,7 @@ The only rules file. Skills and the editorial agent point here; don't copy these
 - **Blog SEO:** title under 60 characters; `meta_description` 150–160 characters; primary keyword in the first 100 words.
 - **Internal links:** link 1–3 published posts where they genuinely help.
 - **One CTA per piece.** It must point at something that exists.
-- **LinkedIn:** one post per file run, 1,200–1,800 characters, hook under 140 characters (no "Excited to share", no "Here are 5 tips", no opening question), short paragraphs, max 3 hashtags at the end, one CTA.
+- **LinkedIn:** built from the blog post's lines, 1,200–1,800 characters, hook under 140 characters (no "Excited to share", no "Here are 5 tips", no opening question), short paragraphs, bare URL to the post at the end, 0–2 hashtags. Timing and posting: the `linkedin` skill.
 - **Newsletter:** parked until the name is decided and the first issue is written by hand.
 
 ## 4. Locale

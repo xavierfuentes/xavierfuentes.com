@@ -7,6 +7,14 @@ description: Draft, edit and polish blog posts for xavierfuentes.com (Ghost). Us
 
 Runs in the main conversation with Xavi. Rules: `.claude/global-rules.md`. Real experiences: `.claude/skills/pipeline/context/memory.md`. **How to write as Xavi: the global `voice` skill, section 2 (assemble from his words).** This skill adds only what's specific to this site.
 
+## Find topics
+
+What he talks about most is what he should write about. Count his longer turns (25+ words) in the transcripts by theme with keyword buckets, then read a sample of his opinion turns ("I think", "the problem is", "what I want") to find the arguments he repeats. Rank by how much he's said × fit with the audience. Never pick a topic that rests on someone's performance or personal matters.
+
+## Several posts at once
+
+One `general-purpose` subagent per post, launched together, each given [references/drafting-brief.md](references/drafting-brief.md) with its topic filled in. Then: review each report (whose line is it, anonymisation), one `editorial` agent over all drafts, re-run `check.py`, add approved stories to `memory.md`, GPTZero each one.
+
 ## Draft from an idea
 
 1. **Read** the idea in `content/ideas/`, `memory.md`, and the titles in `content/posts/`.

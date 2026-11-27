@@ -76,4 +76,8 @@ And the reason why we want that stress testing is just to know what breaks if we
 
 So before you answer the 10x question, write down your 1x.
 
-<!-- [glue] Claude's lines: the opening two sentences; "The old tests said we performed well. What does well look like?" (paraphrase of a colleague); "So the answer is going to be:" (lead-in); the closing action (last line). Headings are Claude's. Anonymised substitutions: "leads per minute" became "the number we process per minute"; named customers became "three more of our biggest customers"; the CEO became "the business". -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: the opening two sentences; "The old tests said we performed well. What does well look like?" (paraphrase of a colleague); "So the answer is going to be:" (lead-in); the closing action (last line). The email footer is Claude's. Headings are Claude's. Anonymised substitutions: "leads per minute" became "the number we process per minute"; named customers became "three more of our biggest customers"; the CEO became "the business". -->

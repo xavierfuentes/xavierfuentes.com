@@ -1,7 +1,7 @@
 ---
 title: "The Jungle Brief"
 slug: newsletter
-status: published
+status: draft
 visibility: public
 meta_title: "The Jungle Brief — Technology Leadership Newsletter"
 meta_description: "Weekly insights on technology strategy, team building, and the decisions that make or break technical organisations. Subscribe free."

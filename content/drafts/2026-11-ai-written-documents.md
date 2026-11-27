@@ -60,4 +60,8 @@ You need to stand behind the numbers. You cannot make them up in a strategy docu
 
 So when someone else receives your page, could it have been summarised in five lines? Then summarise it in five lines. And if you mention a number, say where it comes from.
 
-<!-- [glue] Claude's lines: "This is about AI-written documents, mine included."; "If you use it,"; "I was reading a definition of stable in a plan," (context for the quoted lines); "I sent a colleague a proposal, and he said:"; "If this is seen by the business" (role in place of names); the closing action under "Before you send it". Headings are Claude's, taken from Xavi's phrases. Anonymised: names replaced by "the business" and "one of my leads"; a platform name removed. -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: "This is about AI-written documents, mine included."; "If you use it,"; "I was reading a definition of stable in a plan," (context for the quoted lines); "I sent a colleague a proposal, and he said:"; "If this is seen by the business" (role in place of names); the closing action under "Before you send it". The email footer is Claude's. Headings are Claude's, taken from Xavi's phrases. Anonymised: names replaced by "the business" and "one of my leads"; a platform name removed. -->

@@ -68,4 +68,8 @@ I think the only way to go way faster is by increasing the core product, which r
 
 So next time someone asks for more people to go faster, ask what does faster mean. Then find the boring parts you can outsource, and give that time back to the team.
 
-<!-- [glue] Claude's lines: the opening sentence; "It depends where we want to put it." (completes his cut-off "it depends where we want to put the"); "So, outsourcing the boring parts." and "like upgrades" (shortened from his named examples); "managing the providers" (stand-in for named vendors); "So I said to the team running our infrastructure:"; the closing action. Headings are Claude's. -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: the opening sentence; "It depends where we want to put it." (completes his cut-off "it depends where we want to put the"); "So, outsourcing the boring parts." and "like upgrades" (shortened from his named examples); "managing the providers" (stand-in for named vendors); "So I said to the team running our infrastructure:"; the closing action. The email footer is Claude's. Headings are Claude's. -->

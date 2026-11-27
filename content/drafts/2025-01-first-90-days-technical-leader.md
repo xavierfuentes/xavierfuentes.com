@@ -65,4 +65,8 @@ Someone new on my team shared their own 90-day plan with me. I told them: I thin
 
 So in your first 90 days, find the thing that would unlock credibility, and do that first.
 
-<!-- [glue] Claude's lines: the opening sentence; "our weekly leads meeting", "a reliable test suite", "our stack", "upgrade the database" (replace internal names); "Take deployment plans."; "The leads meeting" (subject added); "Six months in,"; "Someone new on my team shared their own 90-day plan with me. I told them:"; the closing action. Headings are Claude's, mostly lifted from his lines. -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: the opening sentence; "our weekly leads meeting", "a reliable test suite", "our stack", "upgrade the database" (replace internal names); "Take deployment plans."; "The leads meeting" (subject added); "Six months in,"; "Someone new on my team shared their own 90-day plan with me. I told them:"; the closing action. The email footer is Claude's. Headings are Claude's, mostly lifted from his lines. -->

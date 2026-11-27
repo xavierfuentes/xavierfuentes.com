@@ -1,119 +1,28 @@
 ---
-idea_id: 2025-01-first-90-days-technical-leader
+idea_id: "2025-01-first-90-days-technical-leader"
 pillar: leadership-management
-status: posted
-target_audience: new_cto, eng_manager_new_role
-target_outcome: inbound_leads
+status: draft
+posted_on: ""
 ---
 
-# LinkedIn Projections: First 90 Days as Technical Leader
+<!-- Method: Xavi's own lines, taken from the blog post (itself built from his meeting words). Claude added only the [glue] lines. Delete LinkedIn's link preview card before posting (it costs reach); the bare URL doesn't. -->
 
-## Post 1: The Contrarian Take (Wednesday)
+My goal in this company was to put together the boring machine.
 
-Most "first 90 days" advice will get you fired.
+I did a presentation to the team when I joined, after a month or two. I called it the boring machine. It means that there are a lot of tasks that we can automate. There are a lot of tasks that can address tech debt.
 
-Here's why: it's optimised for consultants, not incoming leaders.
+It's to make sure that this is the most boring working place ever, because when you don't need to be thinking about certifications, about upgrading PHP, you just focus on the right things. The way I'm seeing the role now is that I take care of the operations. So I need to put everything in place to make operations boring.
 
-Consultants parachute in, deliver recommendations, and leave before living with the consequences.
+It was a decision that I felt would be more controversial at the beginning, because it was adding more process.
 
-When you're joining as a permanent leader, the dynamics are different. You're not here to assess and advise. You're here to lead a team through change whilst maintaining their trust.
+Six months in, I went to our weekly leads meeting saying, okay, the boring machine, first of all let's celebrate: this is working. People use the language. If you talk about the boring machine, a PM knows what you're talking about. That is a win to me.
 
-That requires something the consulting model ignores: legitimacy.
+Someone new on my team shared their 90-day plan with me. I told them: I think the sequence matters more than the stack. You have a challenge now, which is eroded trust. So I think a reliable test suite would unlock credibility.
 
-Legitimacy isn't granted by your title. It's earned through:
+So in your first 90 days, find the thing that would unlock credibility, and do that first.
 
-→ Demonstrated understanding of context
-→ Respect for what already exists
-→ Thoughtful action that shows you've done the work
+Full post: https://xavierfuentes.com/first-90-days-technical-leader/
 
-New leaders who arrive with transformation agendas often fail not because their ideas are wrong.
+#Leadership #CTO
 
-They fail because they haven't earned the right to implement them.
-
-The best thing you can do in your first 90 days? Deliberately slow down.
-
-I put together a First 90 Days Checklist with the exact framework I recommend to new CTOs and engineering leaders.
-
-Drop a comment or DM me "90 DAYS" and I'll send it over.
-
----
-
-## Post 2: The Framework (Tuesday)
-
-The Restraint-First 90 Days:
-
-Most new leaders try to prove themselves fast. Here's a different approach.
-
-**Weeks 1-4: Deep Listening**
-
-Your only job is to understand. Not to form conclusions. Just absorb.
-
-• 1:1s with every direct report (go one level deeper if you can)
-• Shadow meetings without contributing
-• Read everything: architecture docs, post-mortems, Slack history
-• Ask open questions, resist sharing your observations
-
-**Weeks 5-8: Mapping the Landscape**
-
-Now you can form a picture. Keep it internal.
-
-• What's actually working (there's always more than you think)
-• Genuine pain points vs surface complaints
-• Constraints that shaped current decisions
-• Political landscape: who has influence, who feels overlooked
-
-**Weeks 9-12: Small Wins Only**
-
-Apply strict criteria:
-
-✓ Visible (people notice)
-✓ Quick (days, not weeks)
-✓ Reversible (if it fails, undo it)
-✓ Goodwill-building (makes someone's life easier)
-✓ Low risk (no technical debt, no political landmines)
-
-Bad first moves: reorgs, new processes, stack changes, aggressive targets.
-
-I created a printable checklist with all of this broken down week by week.
-
-Comment "CHECKLIST" and I'll send it to you.
-
----
-
-## Post 3: The Red Flags (Thursday)
-
-4 red flags to spot before you accept a technical leadership role:
-
-**1. High turnover in the role**
-
-You're the 3rd or 4th person in two years? That's not a challenge to overcome. It's a symptom.
-
-Ask why. Really dig. If the answers are vague, run.
-
-**2. Unrealistic timelines already set**
-
-"We need this live in six months" — before you've even assessed the situation.
-
-You're being hired to fail.
-
-**3. Key technical decisions made by non-technical stakeholders**
-
-Especially if those people are politically protected.
-
-You'll spend more time navigating politics than building.
-
-**4. Opacity about the real state of things**
-
-If you can't get straight answers in interviews, you won't get them later.
-
-The best leaders I know have walked away from roles that looked great on paper.
-
-They understood: no amount of skill can fix an environment that doesn't want to be fixed.
-
-Sometimes the restraint you need isn't in how you lead. It's in whether you join at all.
-
----
-
-I wrote a full breakdown of the restraint-first approach to your first 90 days, plus a printable checklist.
-
-Link in comments.
+<!-- [glue] Claude's lines: "Six months in," (lead-in); "So in your first 90 days, find the thing that would unlock credibility, and do that first." (the post's closing glue); the CTA line; hashtags. -->

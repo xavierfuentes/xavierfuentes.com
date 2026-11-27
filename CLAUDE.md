@@ -76,7 +76,7 @@ PERSISTENT BACKLOG:
 |------|------|-----|
 | `pipeline` | skill | Capture an idea; pipeline status (`npm run pipeline`) |
 | `blog` | skill | Idea → draft → publish-ready post |
-| `linkedin` | skill | One LinkedIn post from a published post |
+| `linkedin` | skill | LinkedIn post from a blog post; when and how to post |
 | `ghost` | skill | How the Ghost sync works |
 | `pdf-leadmagnet` | skill | PDF lead magnets (see known issues in the skill) |
 | `editorial` | agent | Read-only PASS/BLOCK review before publishing |

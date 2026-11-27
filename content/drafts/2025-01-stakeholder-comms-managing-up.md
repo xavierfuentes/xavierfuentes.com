@@ -75,4 +75,8 @@ I'm blunt and I'm direct, but I don't mean to be rude. I'm always going to do it
 
 So this week, check every item on the dashboard your execs read has a start date and a due date. If one is going to slip, tell them now.
 
-<!-- [glue] Claude's lines: the opening sentence; "I told one team:"; "My boss" (replaces a name, three times); "So if I say" (lead-in); "And I said:"; "Presenting that unified roadmap" (lead-in); the closing action. Headings are Claude's. -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: the opening sentence; "I told one team:"; "My boss" (replaces a name, three times); "So if I say" (lead-in); "And I said:"; "Presenting that unified roadmap" (lead-in); the closing action. The email footer is Claude's. Headings are Claude's. -->

@@ -75,13 +75,8 @@ You'll find content covering:
 - **Team Building** - Lessons on hiring, developing, and retaining engineering talent
 - **Industry Trends** - Analysis of emerging technologies and practices
 
-## Get In Touch
+## Work with me
 
-I'm always interested in connecting with fellow technical leaders, engineers looking to grow their careers, and organizations building great engineering teams.
+I work with startups and scaleups as a fractional CTO. If you're facing one of the decisions I write about here, email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
-**Connect with me**: [LinkedIn](https://www.linkedin.com/in/xavifuentes/)  
-**Website**: [xavierfuentes.com](https://xavierfuentes.com)
-
----
-
-*Ready to explore the intersection of technology and leadership? Browse my posts or get in touch - I'd love to hear your thoughts and experiences.*
+You can also find me on [LinkedIn](https://www.linkedin.com/in/xavifuentes/).

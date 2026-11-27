@@ -64,4 +64,8 @@ The public API is the base of any computer interface that we want to develop in 
 
 Take the job description for your next engineering role and count how much of it is about writing code. If that's most of it, rewrite it around system design, mentoring and the product.
 
-<!-- [glue] Claude's lines: the opening sentence; "Someone asked to enable the PR reviewer from Claude." (paraphrase of the situation Xavi was answering); the closing action under "Before your next hire". Headings are Claude's. Cleaning beyond fillers: "the guys" → "the people"; "the strategy of the company being headless" → "going headless"; the accountant line tightened; "a senior engineer back end" → "a senior back-end engineer"; a PR size figure removed. -->
+---
+
+Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+
+<!-- [glue] Claude's lines: the opening sentence; "Someone asked to enable the PR reviewer from Claude." (paraphrase of the situation Xavi was answering); the closing action under "Before your next hire". The email footer is Claude's. Headings are Claude's. Cleaning beyond fillers: "the guys" → "the people"; "the strategy of the company being headless" → "going headless"; the accountant line tightened; "a senior engineer back end" → "a senior back-end engineer"; a PR size figure removed. -->

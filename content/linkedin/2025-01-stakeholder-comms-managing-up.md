@@ -2,82 +2,27 @@
 idea_id: "2025-01-stakeholder-comms-managing-up"
 pillar: execution-delivery
 status: draft
-target_audience: cto_startup_scaleup, eng_manager_scaleup, tech_lead
-target_outcome: authority
+posted_on: ""
 ---
 
-# Post 1: Framework (Tuesday)
+<!-- Method: Xavi's own lines, taken from the blog post (itself built from his meeting words). Claude added only the [glue] lines. Delete LinkedIn's link preview card before posting (it costs reach); the bare URL doesn't. -->
 
-Your CEO doesn't need more updates. They need the right updates.
+I don't pretend to know more about tech or engineering than my leads do, because I don't.
 
-Most technical leaders either over-communicate (drowning executives in sprint details) or under-communicate (radio silence until crisis mode).
+I can go and check the code and review PRs. But if I spend the time trying to earn their respect that way, I won't spend the time giving them visibility. My role is an enabling role, period. My role is to remove obstacles, so I don't want to become one.
 
-Here's the 5-bullet template I send every Friday:
+We tend to think that by giving more technical detail we're giving a better explanation, and most of the time that just doesn't work.
 
-1. **Wins** - 1-2 things that shipped or went well
-2. **Progress** - Key metrics against our agreed milestones
-3. **Blockers** - What's slowing us down (if anything)
-4. **Decisions needed** - What I need from you this week
-5. **Looking ahead** - What's coming next week
+When my team started writing more documentation to show progress, I said: "I don't want you to spend time doing that. I trust your judgment. I just want you to tell me next Wednesday, it'll be done. And if it's done on Monday, even better."
 
-Takes 5 minutes to write. 2 minutes to read.
+And if you're not going to be able to do it, tell me now or tomorrow, not two days before the deadline.
 
-The magic is in "decisions needed" - it shifts the dynamic from "reporting to boss" to "partnering on priorities."
+The same goes up. I've gone to my boss and said, "I need to push this. You okay with that, or you want me to do a poor job on both?" And it's like, "No, no, it's fine. Just do this."
 
-What's your format for stakeholder updates?
+This is the first time that we're doing this kind of planning so far ahead. In a month we're going to sit down again and say, "Wow, we were so wrong." And that's absolutely fine, as long as we manage expectations as soon as possible. I'd rather under-commit and over-deliver than the other way around.
 
----
+Full post: https://xavierfuentes.com/stakeholder-comms-managing-up/
 
-# Post 2: Industry Take (Wednesday)
+#Leadership #CTO
 
-The problem isn't your delivery. It's your silence.
-
-I've seen CTOs get fired despite solid technical execution. I've seen others survive major project failures.
-
-The difference? Communication.
-
-Here's what most technical leaders miss:
-
-You know exactly what's happening on your team. Your stakeholders know nothing. This asymmetry means your comfortable silence feels ominous to them.
-
-A week without updates becomes "I wonder if there's a problem."
-
-Two weeks becomes "There's definitely a problem."
-
-A month of silence means "We need to bring in someone to figure out what's going on."
-
-The engineer's default - "I'll surface issues when they arise" - reads to executives as "I'll tell you when it's too late."
-
-Proactive communication isn't about managing perception. It's the price of autonomy.
-
-Would you rather hear "You're updating me too much - just flag the big stuff" or "Can you send me a status update?"
-
-The first earns trust. The second invites scrutiny.
-
----
-
-# Post 3: Personal Lesson (Thursday)
-
-The best career advice I ever got: "It's better to be told to stop communicating than to be chased for updates."
-
-Early in my leadership career, I kept my head down. Shipped reliably. Thought results would speak for themselves.
-
-They didn't.
-
-I still got chased for status updates. Still got pulled into "quick check-ins" that consumed hours. Still felt micromanaged despite delivering consistently.
-
-What changed everything:
-
-I started sending a one-paragraph update every Friday. Here's what happened, here's what's coming, here's what I need.
-
-For the first two months, my CEO read every word. Asked follow-up questions. Requested more detail.
-
-By month three, shorter replies.
-
-By month six: "You don't need to copy me anymore. Just flag anything I should know about."
-
-That sentence is worth more than any promotion. It means you've earned autonomy.
-
-Managing up isn't politics. It's building the trust that lets you do your best work without constant oversight.
-
-What communication habit has earned you the most trust?
+<!-- [glue] Claude's lines: "When my team started writing more documentation to show progress, I said:" (lead-in); "The same goes up."; the CTA line; hashtags. -->
