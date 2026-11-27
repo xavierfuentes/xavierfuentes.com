@@ -3,80 +3,38 @@ title: About Xavier Fuentes
 slug: about
 status: published
 visibility: public
-meta_title: About Xavier Fuentes - Technical Leadership & Engineering Management
-meta_description: Learn about Xavier Fuentes' background in technical leadership, engineering management, and career progression in technology.
+meta_title: About Xavier Fuentes, engineering leader and CTO
+meta_description: Xavi Fuentes runs engineering at a B2B SaaS scaleup in London and was a CTO before. He takes a few advisory calls a month with founders and CTOs. Email him.
 feature_image: https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600
-excerpt: Technical leader passionate about building scalable teams and driving engineering excellence.
+excerpt: Engineering leader in London. I'm paid to solve problems, not to code.
 ---
 
-# About Xavier Fuentes
+I'm Xavi. I run engineering at a B2B SaaS scaleup in London. Before that I was CTO at a logistics SaaS company, and before that I worked on engineering at Nando's.
 
-Hello! I'm **Xavier Fuentes**, a technical leader passionate about building scalable engineering teams and driving innovation through strategic technical decision-making.
+## How I work
 
-## Professional Background
+I'm a software engineer, I love technology, but I don't care. It's just a tool. We're here to solve problems, business problems. I'm paid to solve problems, not to code.
 
-I specialize in **technical leadership** and **engineering management**, with a focus on:
+My management style is high trust, high autonomy and high accountability. I'm going to give you all the autonomy and all the trust to think about those problems. But you're going to be accountable for the outcomes, whether those are good or bad.
 
-### 🎯 **Technical Leadership**
-- Architecting scalable solutions for complex technical challenges
-- Making strategic technology decisions that align with business objectives
-- Leading technical discussions and driving consensus across teams
-- Mentoring engineers and fostering technical growth
+My role is an enabling role, period. My role is to remove obstacles, so I don't want to become one.
 
-### 🏗️ **Engineering Management**
-- Building and scaling high-performing engineering teams
-- Establishing engineering processes that improve productivity and quality
-- Creating cultures of innovation, collaboration, and continuous learning
-- Balancing technical debt with feature development
+I'm blunt and I'm direct, but I don't mean to be rude. I'm always going to do it with a smile on my face. Blame my Spanish brain or Mediterranean blood, whatever you want. You can be direct with me, and we're going to get there much faster.
 
-### 📈 **Career Development**
-- Helping engineers transition from individual contributors to leadership roles
-- Designing career progression frameworks that work in practice
-- Navigating the challenges of growing from engineer to tech lead to manager
+## Some things I've done
 
-## What I Bring
+At Nando's we pushed to build our own kitchen display system, because the off-the-shelf ones couldn't model how the kitchen actually cooks. We also Terraformed pretty much the entire enterprise. We ended up with a single repository called infrastructure, with everything inside, and that was a huge improvement for disaster recovery, to be honest.
 
-### **Strategic Thinking**
-Ability to see the big picture and make decisions that balance short-term needs with long-term technical vision.
-
-### **Team Building**
-Experience in hiring, onboarding, and developing engineers across all levels of seniority.
-
-### **Process Innovation**
-Track record of implementing engineering practices that improve code quality, deployment frequency, and team satisfaction.
-
-### **Cross-Functional Collaboration**
-Strong background in working with product, design, and business stakeholders to deliver impactful solutions.
-
-## Organization
-
-**Mad Monkey Club** - Where I focus on building innovative technical solutions and fostering engineering excellence.
-
-## Why This Blog?
-
-This blog serves multiple purposes:
-
-### **For Recruiters & Executives**
-Get insight into my technical leadership philosophy, approach to problem-solving, and track record of building successful engineering teams.
-
-### **For Fellow Engineers**
-Share lessons learned, practical advice, and real-world case studies that can help in your own career progression.
-
-### **For Tech Leaders**
-Discuss challenges we all face - from technical debt management to team scaling, from architecture decisions to engineering culture.
-
-## Content Focus
-
-You'll find content covering:
-
-- **Engineering Leadership** - Practical advice on leading technical teams
-- **Career Progression** - Strategies for growing in tech leadership roles  
-- **Technical Strategy** - Approaches to making architectural and technology decisions
-- **Team Building** - Lessons on hiring, developing, and retaining engineering talent
-- **Industry Trends** - Analysis of emerging technologies and practices
+Where I work now, my goal was to put together the boring machine: automate what can be automated, deal with the tech debt, and make operations boring, so the team can focus on the right things.
 
 ## Work with me
 
-I work with startups and scaleups as a fractional CTO. If you're facing one of the decisions I write about here, email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Alongside my job, I take a few advisory calls a month with founders and CTOs who are facing the kind of decisions I write about here: a new service or the monolith, hiring or outsourcing, how to scale. Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 You can also find me on [LinkedIn](https://www.linkedin.com/in/xavifuentes/).
+
+## Outside work
+
+I'm from Barcelona and I live in London. I'm a huge fan of ramen. I made it at home not long ago. It took me a bloody week to make it from scratch.
+
+<!-- Method: Xavi's own lines from work meetings (2026, anonymised) and the Nando's story in memory.md. [glue] Claude's lines: the opening paragraph (facts from Xavi, 27 November 2026); "At Nando's we pushed to build our own kitchen display system, because the off-the-shelf ones couldn't model how the kitchen actually cooks." (from memory.md); "Where I work now, ... so the team can focus on the right things." (paraphrase of his boring-machine lines); the "Work with me" paragraph (the offer Xavi chose); "I'm from Barcelona and I live in London." Headings are Claude's. -->
