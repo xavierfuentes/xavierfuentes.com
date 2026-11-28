@@ -72,6 +72,6 @@ So before your next big release, write down how it reaches production and ask wh
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=deployment-plan-forcing-function), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: "In one postmortem, a colleague said that" (the smaller-deployments point was raised by a colleague; Xavi agreed with it); "It's just a checkbox on the release" ("on the release" added); "On one release,"; "I held off the production release because there was the risk of our customers' authentication breaking. When it went out later, it still broke authentication for some API customers."; "I had said it in a comment on the plan:"; "My first thought that morning was"; "that shouldn't come just from QA" (was a named colleague); "I was not aware of most of this" (was "90% of this"); the closing action. The email footer is Claude's. Headings are Claude's. -->

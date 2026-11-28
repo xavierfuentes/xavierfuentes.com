@@ -21,7 +21,7 @@ I'm not against it. Everyone should use it. But it's not fair to ask me to read 
 
 Could it have been summarised in five lines? Then summarise it in five lines.
 
-Full post: https://xavierfuentes.com/ai-written-documents/
+Full post: https://xavierfuentes.com/ai-written-documents/?utm_source=linkedin&utm_medium=social&utm_campaign=ai-written-documents
 
 #AI #Communication
 

@@ -12,7 +12,7 @@ Rules: `.claude/global-rules.md`. Voice: the global `voice` skill. Why the rules
 1. **Source:** one blog post (draft or published). Its body is already Xavi's words, so the LinkedIn post is lifted from it, not rewritten.
 2. **Pick one point** and the lines that carry it. The post opens with his own line, under 140 characters, and the first ~210 characters (what shows before "see more") must make someone want the rest. A claim, not a question.
 3. **Body:** his lines from the post, in short paragraphs. Glue only to join them; list it in a `<!-- [glue] -->` comment. 1,200–1,800 characters (`wc -m` on the body).
-4. **End:** `Full post: https://xavierfuentes.com/<slug>/` as a bare URL, then 0–2 hashtags. No "link in the first comment": it doesn't help reach and LinkedIn doesn't count those clicks.
+4. **End:** `Full post: https://xavierfuentes.com/<slug>/?utm_source=linkedin&utm_medium=social&utm_campaign=<slug>` as a bare URL (the UTMs let Umami and Ghost member sources credit LinkedIn per post), then 0–2 hashtags. No "link in the first comment": it doesn't help reach and LinkedIn doesn't count those clicks.
 5. **Check:** `python3 ~/.claude/skills/voice/scripts/check.py <file> --source <blog draft> <source lines>`, 85% or more his words. Then Xavi runs it through GPTZero.
 6. **Save** to `content/linkedin/<same filename as the blog post>.md`:
 

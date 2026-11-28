@@ -29,7 +29,7 @@ We're going to start simple, we're going to deliver the value. But these are the
 
 So this week, take the next new service someone proposes and ask what breaks if you don't separate it. If the answer is nothing, that's it. Monolith.
 
-Full post: https://xavierfuentes.com/startup-microservices-vs-monolith/
+Full post: https://xavierfuentes.com/startup-microservices-vs-monolith/?utm_source=linkedin&utm_medium=social&utm_campaign=startup-microservices-vs-monolith
 
 #SoftwareArchitecture #Startups
 

@@ -78,6 +78,6 @@ So before you answer the 10x question, write down your 1x.
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=scaling-find-your-baseline), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: the opening two sentences; "The old tests said we performed well. What does well look like?" (paraphrase of a colleague); "So the answer is going to be:" (lead-in); the closing action (last line). The email footer is Claude's. Headings are Claude's. Anonymised substitutions: "leads per minute" became "the number we process per minute"; named customers became "three more of our biggest customers"; the CEO became "the business". -->

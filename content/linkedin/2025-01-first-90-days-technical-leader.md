@@ -21,7 +21,7 @@ Someone new on my team shared their 90-day plan with me. I told them: I think th
 
 So in your first 90 days, find the thing that would unlock credibility, and do that first.
 
-Full post: https://xavierfuentes.com/first-90-days-technical-leader/
+Full post: https://xavierfuentes.com/first-90-days-technical-leader/?utm_source=linkedin&utm_medium=social&utm_campaign=first-90-days-technical-leader
 
 #Leadership #CTO
 

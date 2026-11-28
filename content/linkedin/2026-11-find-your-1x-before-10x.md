@@ -25,7 +25,7 @@ So that if we say, in order to go 10x we actually need three more DevOps teams, 
 
 So before you answer the 10x question, write down your 1x.
 
-Full post: https://xavierfuentes.com/scaling-find-your-baseline/
+Full post: https://xavierfuentes.com/scaling-find-your-baseline/?utm_source=linkedin&utm_medium=social&utm_campaign=scaling-find-your-baseline
 
 #Scalability #CTO
 

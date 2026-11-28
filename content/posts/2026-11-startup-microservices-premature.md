@@ -54,6 +54,6 @@ So this week, take the next new service someone proposes and ask what breaks if 
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=startup-microservices-vs-monolith), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: the opening sentence; "The answer was: nothing. It would just add more complexity to the service we already had." (paraphrase of the team's answer); "So I said to the person running our infrastructure:"; "Another team was deciding whether a new public API needed its own gateway or could live in the monolith."; "Nobody had a candidate yet." (paraphrase of a colleague); the closing action. The email footer is Claude's. Headings are Claude's. -->

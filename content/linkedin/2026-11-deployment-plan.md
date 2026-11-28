@@ -23,7 +23,7 @@ It's not to slow you down, and it's not to blame. It's to force a thinking proce
 
 I'm talking before coding. It should be an instrument for the team to raise concerns about the architecture, if anything. It should trigger conversations that right now happen either sequentially, which is not efficient, or not at all.
 
-Full post: https://xavierfuentes.com/deployment-plan-forcing-function/
+Full post: https://xavierfuentes.com/deployment-plan-forcing-function/?utm_source=linkedin&utm_medium=social&utm_campaign=deployment-plan-forcing-function
 
 #SoftwareDelivery #EngineeringLeadership
 

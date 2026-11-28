@@ -62,6 +62,6 @@ So when someone else receives your page, could it have been summarised in five l
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=ai-written-documents), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: "This is about AI-written documents, mine included."; "If you use it,"; "I was reading a definition of stable in a plan," (context for the quoted lines); "I sent a colleague a proposal, and he said:"; "If this is seen by the business" (role in place of names); the closing action under "Before you send it". The email footer is Claude's. Headings are Claude's, taken from Xavi's phrases. Anonymised: names replaced by "the business" and "one of my leads"; a platform name removed. -->

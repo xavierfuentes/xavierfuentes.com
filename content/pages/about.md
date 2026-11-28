@@ -29,7 +29,7 @@ Where I work now, my goal was to put together the boring machine: automate what 
 
 ## Work with me
 
-Alongside my job, I take a few advisory calls a month with founders and CTOs who are facing the kind of decisions I write about here: a new service or the monolith, hiring or outsourcing, how to scale. Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Alongside my job, I take a few advisory calls a month with founders and CTOs who are facing the kind of decisions I write about here: a new service or the monolith, hiring or outsourcing, how to scale. [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=about), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 You can also find me on [LinkedIn](https://www.linkedin.com/in/xavifuentes/).
 

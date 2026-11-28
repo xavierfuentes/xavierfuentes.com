@@ -77,6 +77,6 @@ So this week, check every item on the dashboard your execs read has a start date
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=stakeholder-comms-managing-up), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: the opening sentence; "I told one team:"; "My boss" (replaces a name, three times); "So if I say" (lead-in); "And I said:"; "Presenting that unified roadmap" (lead-in); the closing action. The email footer is Claude's. Headings are Claude's. -->

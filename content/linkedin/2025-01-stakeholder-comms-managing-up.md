@@ -21,7 +21,7 @@ The same goes up. I've gone to my boss and said, "I need to push this. You okay 
 
 This is the first time that we're doing this kind of planning so far ahead. In a month we're going to sit down again and say, "Wow, we were so wrong." And that's absolutely fine, as long as we manage expectations as soon as possible. I'd rather under-commit and over-deliver than the other way around.
 
-Full post: https://xavierfuentes.com/stakeholder-comms-managing-up/
+Full post: https://xavierfuentes.com/stakeholder-comms-managing-up/?utm_source=linkedin&utm_medium=social&utm_campaign=stakeholder-comms-managing-up
 
 #Leadership #CTO
 

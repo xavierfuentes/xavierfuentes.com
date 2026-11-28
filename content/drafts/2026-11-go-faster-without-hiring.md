@@ -70,6 +70,6 @@ So next time someone asks for more people to go faster, ask what does faster mea
 
 ---
 
-Working through something like this with your own team? Email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
+Working through something like this with your own team? [Book a 30-minute call](https://book.xavierfuentes.com/30min?utm_source=blog&utm_medium=cta&utm_campaign=go-faster-without-hiring), or email me at [me@xavierfuentes.com](mailto:me@xavierfuentes.com).
 
 <!-- [glue] Claude's lines: the opening sentence; "It depends where we want to put it." (completes his cut-off "it depends where we want to put the"); "So, outsourcing the boring parts." and "like upgrades" (shortened from his named examples); "managing the providers" (stand-in for named vendors); "So I said to the team running our infrastructure:"; the closing action. The email footer is Claude's. Headings are Claude's. -->

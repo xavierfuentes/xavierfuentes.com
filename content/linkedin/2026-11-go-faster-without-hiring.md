@@ -19,7 +19,7 @@ Even if we hire five people tomorrow, they're going to take some time. They're g
 
 I think more focus is going to actually help the team feel more confident and start delivering more. So, outsourcing the boring parts. Stuff that doesn't really require your brains, it requires your skills, like upgrades. That means we can outsource it somewhere else in order for you to use your brains and your knowledge of the company and the market.
 
-Full post: https://xavierfuentes.com/go-faster-without-hiring/
+Full post: https://xavierfuentes.com/go-faster-without-hiring/?utm_source=linkedin&utm_medium=social&utm_campaign=go-faster-without-hiring
 
 #EngineeringLeadership #CTO
 

@@ -21,7 +21,7 @@ Your job is now reviewing code more than generating code. It's like your account
 
 When interviewing people for technical roles, we should put a lot more emphasis on saying you will be expected to know more about the product and the market and the industry. Contribute to the product, not to the tech stack only.
 
-Full post: https://xavierfuentes.com/hire-architects-not-builders/
+Full post: https://xavierfuentes.com/hire-architects-not-builders/?utm_source=linkedin&utm_medium=social&utm_campaign=hire-architects-not-builders
 
 #Hiring #AI
 
