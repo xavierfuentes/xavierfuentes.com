@@ -57,6 +57,8 @@ Keep last 10 completed tasks for context.
 
 | Task | Idea/File | Completed |
 |------|-----------|-----------|
+| Booking funnel tracking: Umami site cal.madmonkey.club (goal "Booked a call" = /booking/*, funnel /xavi* → /booking/*), Cal.diy Umami app on the 15 and 30 min events, Ghost member sources on. Test booking showed UTMs in Cal and Umami, then cancelled. A funnel can't span blog → Cal (two Umami sites): read utm_campaign instead | Umami stats.madmonkey.club, Cal.diy | 29/11/2026 |
+| Booking link + email CTA in post footers and about page; UTMs on LinkedIn post links | `content/`, `linkedin` skill | 28/11/2026 |
 | Unpublished 3 Claude-written posts; published microservices post | `content/posts/2026-11-startup-microservices-premature.md` | 27/11/2026 |
 | Built global `voice` skill with evals | `~/.claude/skills/voice/` | 26/11/2026 |
 | Publish Stakeholder Comms article + LinkedIn | `2025-01-stakeholder-comms-managing-up` | 19/01/2026 |
